@@ -10,7 +10,7 @@
     "nodemon": "^3.1.9"
   },
   "scripts": {
-    "start": "nodemon app.js",
-    "build": "echo 'No build step needed'"
+    "start": "node init && nodemon app.js",
+    "build": "node init && echo 'No build step needed'"
   }
 }
